@@ -1,4 +1,4 @@
-\## Unreleased
+\## v1.1.0
 
 \- The introduction and history documents were updated as part of collaborative work through separate feature branches and pull requests.
 
